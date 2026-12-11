@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <title>Filippos Kouretas | Football Portfolio</title>
-    <meta name="description" content="Το επίσημο ποδοσφαιρικό portfolio του Φίλιππου Κουρέτα. Ένα ανερχόμενο ταλέντο στο βέλγικο ποδόσφαιρο, παίκτης της KSV Oudenaarde U13 και βραβευμένος ως Best Talent στο Valencia CF Camp.">
-    <meta name="keywords" content="Filippos Kouretas, Φίλιππος Κουρέτας, football, ποδόσφαιρο, talent, Belgium, KSV Oudenaarde, Valencia CF, U13, soccer portfolio, highlights">
+    <meta name="description" content="Το επίσημο ποδοσφαιρικό portfolio του Φίλιππου Κουρέτα. Ένα ανερχόμενο ταλέντο στο βέλγικο ποδόσφαιρο, παίκτης της KSV Oudenaarde U14 Interprovinciaal (U15 από τον Ιανουάριο) και βραβευμένος ως Best Talent στο Valencia CF Camp.">
+    <meta name="keywords" content="Filippos Kouretas, Φίλιππος Κουρέτας, football, ποδόσφαιρο, talent, Belgium, KSV Oudenaarde, U14, U15, Valencia CF, soccer portfolio, highlights">
     <meta name="author" content="Filippos Kouretas">
     <meta name="robots" content="index, follow">
 
@@ -116,9 +116,11 @@
                     </a>
                 </div>
                 <div class="hidden md:flex items-center space-x-4">
-                    <a href="#about" class="text-gray-600 hover:text-gray-900">Σχετικά</a>
-                    <a href="#stats" class="text-gray-600 hover:text-gray-900">Στατιστικά</a>
-                    <a href="#photos-videos" class="text-gray-600 hover:text-gray-900">Media</a>
+                    <a href="#player-profile" class="text-gray-600 hover:text-gray-900" data-lang="nav-profile">Προφίλ</a>
+                    <a href="#about" class="text-gray-600 hover:text-gray-900" data-lang="nav-about">Σχετικά</a>
+                    <a href="#stats" class="text-gray-600 hover:text-gray-900" data-lang="nav-stats">Στατιστικά</a>
+                    <a href="#photos-videos" class="text-gray-600 hover:text-gray-900" data-lang="nav-media">Media</a>
+                    <a href="#contact" class="text-gray-600 hover:text-gray-900" data-lang="nav-contact">Επικοινωνία</a>
                     <div class="relative">
                         <select id="language-selector" class="block w-full px-3 py-2 text-base font-medium text-gray-700 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-indigo-500">
                             <option value="el">Ελληνικά</option>
@@ -144,9 +146,11 @@
         </div>
         <div class="md:hidden hidden" id="mobile-menu">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
-                <a href="#about" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Σχετικά</a>
-                <a href="#stats" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Στατιστικά</a>
-                <a href="#photos-videos" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium">Media</a>
+                <a href="#player-profile" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium" data-lang="nav-profile">Προφίλ</a>
+                <a href="#about" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium" data-lang="nav-about">Σχετικά</a>
+                <a href="#stats" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium" data-lang="nav-stats">Στατιστικά</a>
+                <a href="#photos-videos" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium" data-lang="nav-media">Media</a>
+                <a href="#contact" class="text-gray-600 hover:bg-gray-50 hover:text-gray-900 block px-3 py-2 rounded-md text-base font-medium" data-lang="nav-contact">Επικοινωνία</a>
             </div>
         </div>
     </nav>
@@ -158,9 +162,56 @@
                 <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight text-white mb-4" data-lang="hero-title">
                     Φίλιππος Κουρέτας
                 </h1>
-                <p class="text-lg md:text-xl text-gray-200 mb-8" data-lang="hero-subtitle">
+                <p class="text-lg md:text-xl text-gray-200 mb-6" data-lang="hero-subtitle">
                     Ταλέντο στο Βέλγικο Ποδόσφαιρο
                 </p>
+                <div class="inline-block bg-blue-600 text-white text-sm md:text-base font-semibold px-4 py-2 rounded-full shadow-lg" data-lang="hero-u15-badge">
+                    KSV Oudenaarde U14 Interprovinciaal • Από τον Ιανουάριο (2027) στην U15
+                </div>
+            </div>
+        </section>
+
+        <!-- Scouting Player Profile Card -->
+        <section id="player-profile" class="py-12 bg-white border-b border-gray-200">
+            <div class="container mx-auto px-6 max-w-5xl">
+                <div class="bg-gray-50 border border-gray-200 rounded-2xl shadow-lg p-6 md:p-8">
+                    <div class="flex flex-col md:flex-row md:items-center md:justify-between border-b border-gray-200 pb-4 mb-6 gap-3">
+                        <div>
+                            <span class="text-xs uppercase tracking-wider font-bold text-blue-600" data-lang="profile-eyebrow">Scouting Fact Sheet</span>
+                            <h2 class="text-2xl md:text-3xl font-extrabold text-gray-900" data-lang="profile-title">Player Profile</h2>
+                        </div>
+                        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs md:text-sm font-bold bg-indigo-100 text-indigo-800" data-lang="profile-january-pill">
+                            ⚡ Από τον Ιανουάριο (2027) θα παίζει στην U15
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                            <p class="text-xs font-semibold uppercase text-gray-400 mb-1" data-lang="profile-dob-label">Ημερομηνία Γέννησης</p>
+                            <p class="text-lg font-bold text-gray-900" data-lang="profile-dob-value">05/09/2013 <span class="text-sm font-normal text-gray-500">(13 ετών)</span></p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                            <p class="text-xs font-semibold uppercase text-gray-400 mb-1" data-lang="profile-pos-label">Θέση</p>
+                            <p class="text-lg font-bold text-gray-900" data-lang="profile-pos-value">Εξτρέμ <span class="block text-sm font-medium text-blue-700">Προτιμώμενες θέσεις: Δεξί Εξτρέμ / Αριστερό Εξτρέμ</span></p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                            <p class="text-xs font-semibold uppercase text-gray-400 mb-1" data-lang="profile-foot-label">Πόδι</p>
+                            <p class="text-lg font-bold text-gray-900" data-lang="profile-foot-value">Δεξί Πόδι (Right Foot)</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm">
+                            <p class="text-xs font-semibold uppercase text-gray-400 mb-1" data-lang="profile-hw-label">Ύψος / Βάρος</p>
+                            <p class="text-lg font-bold text-gray-900">1.62 m / 48 kg</p>
+                        </div>
+
+                        <div class="bg-white p-4 rounded-xl border border-gray-200 shadow-sm sm:col-span-2">
+                            <p class="text-xs font-semibold uppercase text-gray-400 mb-1" data-lang="profile-cat-label">Κατηγορία & Σεζόν 2026–2027</p>
+                            <p class="text-lg font-bold text-gray-900" data-lang="profile-cat-value">U14 Interprovinciaal – KSV Oudenaarde</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -172,14 +223,14 @@
                         <div class="text-5xl mb-4" role="img" aria-label="Soccer ball">⚽</div>
                         <h3 class="text-xl font-semibold mb-2" data-lang="about-card-1-title">Το Ταξίδι του Ποδοσφαίρου</h3>
                         <p class="text-gray-600" data-lang="about-card-1-text">
-                            Ο Φίλιππος, ένας ταλαντούχος 12χρονος ποδοσφαιριστής με ελληνική καταγωγή, ξεκίνησε την πορεία του στο ποδόσφαιρο στην ηλικία των 5 ετών με την KWS Desselgem.
+                            Ο Φίλιππος, ένας ταλαντούχος 13χρονος ποδοσφαιριστής με ελληνική καταγωγή, ξεκίνησε την πορεία του στο ποδόσφαιρο στην ηλικία των 5 ετών με την KWS Desselgem.
                         </p>
                     </div>
                     <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
                         <div class="text-5xl mb-4" role="img" aria-label="Team jersey">👕</div>
                         <h3 class="text-xl font-semibold mb-2" data-lang="about-card-2-title">Εντυπωσιακό Βιογραφικό</h3>
                         <p class="text-gray-600" data-lang="about-card-2-text">
-                            Έχοντας περάσει έξι χρόνια με την Racing Waregem, ο Φίλιππος μεταγράφηκε φέτος στην KSV Oudenaarde U13, αναδεικνύοντας τις ικανότητές του.
+                            Έχοντας περάσει έξι χρόνια με την Racing Waregem, ο Φίλιππος αγωνίζεται στην KSV Oudenaarde U14 Interprovinciaal (σεζόν 2026–2027) και από τον Ιανουάριο θα παίζει στην U15.
                         </p>
                     </div>
                     <div class="bg-white rounded-xl shadow-lg p-6 flex flex-col items-center text-center">
@@ -214,7 +265,7 @@
                     <div class="w-full lg:w-1/2 bg-white p-6 rounded-xl shadow-lg flex flex-col h-full">
                         <h3 class="text-xl font-semibold mb-4 text-gray-800" data-lang="skills-chart-title">Θέσεις & Δεξιότητες</h3>
                         <p class="text-gray-600 mb-4" data-lang="skills-chart-text">
-                            Ο Φίλιππος διαπρέπει σε πολλές θέσεις, με κύρια την επίθεση. Η ικανότητά του να σκοράρει και να δημιουργεί ευκαιρίες τον καθιστούν πολύτιμο παίκτη.
+                            Ο Φίλιππος διαπρέπει ως Winger (Preferred positions: RW / LW), συνδυάζοντας ταχύτητα, ντρίμπλα και εκτελεστική δεινότητα στην επίθεση.
                         </p>
                         <div class="chart-container flex-grow">
                             <canvas id="skillsChart"></canvas>
@@ -397,7 +448,18 @@
                 </div>
             </div>
 
-            <div class="mt-16 text-center bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+            <div id="contact" class="mt-16 text-center bg-white p-8 rounded-2xl shadow-md border border-gray-100">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2" data-lang="contact-heading">Άμεση Επικοινωνία (Scouts & Academies)</h3>
+                <p class="text-sm text-gray-500 mb-6" data-lang="contact-subtext">Επικοινωνήστε απευθείας με τον εκπρόσωπο / γονέα του παίκτη:</p>
+                <div class="flex flex-col md:flex-row justify-center items-center gap-4 mb-8">
+                    <a href="mailto:djthunder77@gmail.com" class="flex items-center text-base md:text-lg text-white bg-blue-600 hover:bg-blue-700 font-semibold px-6 py-3 rounded-full shadow hover:shadow-md transition-all">
+                        ✉️ djthunder77@gmail.com
+                    </a>
+                    <a href="https://wa.me/32484736347" target="_blank" rel="noopener noreferrer" class="flex items-center text-base md:text-lg text-white bg-green-600 hover:bg-green-700 font-semibold px-6 py-3 rounded-full shadow hover:shadow-md transition-all">
+                        💬 WhatsApp: +32 484 73 63 47
+                    </a>
+                </div>
+
                 <h3 class="text-2xl font-bold text-gray-800 mb-6" data-lang="follow-title">Follow him @</h3>
                 <div class="flex flex-col md:flex-row justify-center items-center gap-6">
                     <a href="https://www.tiktok.com/@filippos_fk7" target="_blank" class="flex items-center text-lg md:text-xl text-gray-800 hover:text-black font-semibold bg-gray-50 px-6 py-3 rounded-full shadow hover:shadow-md transition-all">
@@ -416,7 +478,7 @@
 
     <footer class="bg-white py-6 mt-12 shadow-inner">
         <div class="container mx-auto px-6 text-center text-gray-500">
-            <p data-lang="footer-text">© 2024 Filippos Kouretas Portfolio. Με την επιφύλαξη παντός δικαιώματος.</p>
+            <p data-lang="footer-text">© 2026 Filippos Kouretas Portfolio. Με την επιφύλαξη παντός δικαιώματος.</p>
         </div>
     </footer>
 
@@ -429,20 +491,38 @@
     <script>
         const translations = {
             'el': {
+                'nav-profile': 'Προφίλ',
+                'nav-about': 'Σχετικά',
+                'nav-stats': 'Στατιστικά',
+                'nav-media': 'Media',
+                'nav-contact': 'Επικοινωνία',
                 'hero-title': 'Φίλιππος Κουρέτας',
                 'hero-subtitle': 'Ταλέντο στο Βέλγικο Ποδόσφαιρο',
+                'hero-u15-badge': 'KSV Oudenaarde U14 Interprovinciaal • Από τον Ιανουάριο (2027) στην U15',
+                'profile-eyebrow': 'Scouting Fact Sheet',
+                'profile-title': 'Player Profile',
+                'profile-january-pill': '⚡ Από τον Ιανουάριο (2027) θα παίζει στην U15',
+                'profile-dob-label': 'Ημερομηνία Γέννησης',
+                'profile-dob-value': '05/09/2013 <span class="text-sm font-normal text-gray-500">(13 ετών)</span>',
+                'profile-pos-label': 'Θέση',
+                'profile-pos-value': 'Εξτρέμ <span class="block text-sm font-medium text-blue-700">Προτιμώμενες θέσεις: Δεξί Εξτρέμ / Αριστερό Εξτρέμ</span>',
+                'profile-foot-label': 'Πόδι',
+                'profile-foot-value': 'Δεξί Πόδι (Right Foot)',
+                'profile-hw-label': 'Ύψος / Βάρος',
+                'profile-cat-label': 'Κατηγορία & Σεζόν 2026–2027',
+                'profile-cat-value': 'U14 Interprovinciaal – KSV Oudenaarde',
                 'about-heading': 'Σχετικά με τον Φίλιππο',
                 'about-card-1-title': 'Το Ταξίδι του Ποδοσφαίρου',
-                'about-card-1-text': 'Ο Φίλιππος, ένας ταλαντούχος 12χρονος ποδοσφαιριστής με ελληνική καταγωγή, ξεκίνησε την πορεία του στο ποδόσφαιρο στην ηλικία των 5 ετών με την KWS Desselgem.',
+                'about-card-1-text': 'Ο Φίλιππος, ένας ταλαντούχος 13χρονος ποδοσφαιριστής με ελληνική καταγωγή, ξεκίνησε την πορεία του στο ποδόσφαιρο στην ηλικία των 5 ετών με την KWS Desselgem.',
                 'about-card-2-title': 'Εντυπωσιακό Βιογραφικό',
-                'about-card-2-text': 'Έχοντας περάσει έξι χρόνια με την Racing Waregem, ο Φίλιππος μεταγράφηκε φέτος στην KSV Oudenaarde U13, αναδεικνύοντας τις ικανότητές του.',
+                'about-card-2-text': 'Έχοντας περάσει έξι χρόνια με την Racing Waregem, ο Φίλιππος αγωνίζεται στην KSV Oudenaarde U14 Interprovinciaal (σεζόν 2026–2027) και από τον Ιανουάριο θα παίζει στην U15.',
                 'about-card-3-title': 'Αναγνώριση στην Βαλένθια',
                 'about-card-3-text': 'Σε ένα ποδοσφαιρικό camp της Valencia CF, ο Ισπανός προπονητής Ignacio Pardo τον ξεχώρισε ως ένα από τα κορυφαία ταλέντα του camp.',
                 'about-card-4-title': 'Εθνική Αναγνώριση',
                 'about-card-4-text': 'Η συμμετοχή του στην U12 Vlaamse Selectie της Δυτικής Φλάνδρας ήταν ένα σημαντικό επίτευγμα. Ανάμεσα σε πάνω από 2.000 παιδιά, ο Φίλιππος μπήκε στην τελική ομάδα.',
                 'stats-heading': 'Στατιστικά & Δεξιότητες',
                 'skills-chart-title': 'Θέσεις & Δεξιότητες',
-                'skills-chart-text': 'Ο Φίλιππος διαπρέπει σε πολλές θέσεις, με κύρια την επίθεση. Η ικανότητά του να σκοράρει και να δημιουργεί ευκαιρίες τον καθιστούν πολύτιμο παίκτη.',
+                'skills-chart-text': 'Ο Φίλιππος διαπρέπει ως Εξτρέμ (Δεξί / Αριστερό Εξτρέμ), συνδυάζοντας ταχύτητα, ντρίμπλα και εκτελεστική δεινότητα στην επίθεση.',
                 'performance-chart-title': 'Εξέλιξη Απόδοσης',
                 'performance-chart-text': 'Η απόδοσή του δείχνει σταθερή ανοδική πορεία, με συνεχή βελτίωση στις επιδόσεις του.',
                 'media-heading': 'Φωτογραφίες & Βίντεο',
@@ -465,8 +545,10 @@
                 'facebook-title': 'Ανάρτηση στο Facebook',
                 'video-talent-award': 'Βίντεο: Filippos won the talent award',
                 'valencia-camp-title': '🦇 Valencia CF Camp 2025',
+                'contact-heading': 'Άμεση Επικοινωνία (Scouts & Academies)',
+                'contact-subtext': 'Επικοινωνήστε απευθείας με τον εκπρόσωπο / γονέα του παίκτη:',
                 'follow-title': 'Ακολουθήστε τον Φίλιππο @',
-                'footer-text': '© 2024 Filippos Kouretas Portfolio. Με την επιφύλαξη παντός δικαιώματος.',
+                'footer-text': '© 2026 Filippos Kouretas Portfolio. Με την επιφύλαξη παντός δικαιώματος.',
                 'about-card-5-title': 'Επιστροφή στη Βαλένθια',
                 'about-card-5-text': 'Η επιστροφή στη Βαλένθια τον Ιανουάριο του 2026 ήταν κάτι πολύ περισσότερο από ένα ποδοσφαιρικό ταξίδι. Ήταν μια εμπειρία ζωής!<br><br>Μετά την κατάκτηση του βραβείου "Best Talent" στο καλοκαιρινό καμπ, ο Φίλιππος βρέθηκε ξανά στην Ισπανία, αυτή τη φορά για να ζήσει τον παλμό ενός μεγάλου ευρωπαϊκού αγώνα από μέσα.<br><br>🌟 <strong>Τα Highlights:</strong><br>✅ Elite Προπόνηση: Συμμετείχε σε υψηλής έντασης προπονήσεις υπό την καθοδήγηση των προπονητών της Valencia C.F., κερδίζοντας νέες γνώσεις και πολύτιμη εμπειρία.<br>✅ Το Όνειρο: Η πιο μαγική στιγμή ήρθε κατά τη διάρκεια του αγώνα Βαλένθια - Εσπανιόλ. Ο Φίλιππος στάθηκε στο τούνελ των παικτών, ήρθε πρόσωπο με πρόσωπο με τα είδωλά του, αντάλλαξε χειραψίες με τους επαγγελματίες και περπάτησε στον αγωνιστικό χώρο του εμβληματικού Estadio Mestalla υπό το χειροκρότημα του κόσμου!<br><br>Η συγκέντρωση και η χαρά στα μάτια του τα λένε όλα. Συνεχίζουμε με σκληρή δουλειά και μεγάλα όνειρα! 💪',
                 'mestalla-title': 'Filippos στο Mestalla stadium',
@@ -476,20 +558,38 @@
                 'mestalla-cap-4': 'Στη γραμμή με τους επαγγελματίες.'
             },
             'en': {
+                'nav-profile': 'Profile',
+                'nav-about': 'About',
+                'nav-stats': 'Stats',
+                'nav-media': 'Media',
+                'nav-contact': 'Contact',
                 'hero-title': 'Filippos Kouretas',
                 'hero-subtitle': 'Rising Football Talent from Belgium',
+                'hero-u15-badge': 'KSV Oudenaarde U14 Interprovinciaal • From January (2027) playing in U15',
+                'profile-eyebrow': 'Scouting Fact Sheet',
+                'profile-title': 'Player Profile',
+                'profile-january-pill': '⚡ From January (2027) playing in U15',
+                'profile-dob-label': 'Date of Birth',
+                'profile-dob-value': '05/09/2013 <span class="text-sm font-normal text-gray-500">(13 years old)</span>',
+                'profile-pos-label': 'Position',
+                'profile-pos-value': 'Winger <span class="block text-sm font-medium text-blue-700">Preferred positions: RW / LW</span>',
+                'profile-foot-label': 'Foot',
+                'profile-foot-value': 'Right Foot',
+                'profile-hw-label': 'Height / Weight',
+                'profile-cat-label': 'Category & Season 2026–2027',
+                'profile-cat-value': 'U14 Interprovinciaal – KSV Oudenaarde',
                 'about-heading': 'About Filippos',
                 'about-card-1-title': 'The Football Journey',
-                'about-card-1-text': 'Filippos, a talented 12-year-old football player of Greek descent, began his journey at age 5 with KWS Desselgem.',
+                'about-card-1-text': 'Filippos, a talented 13-year-old football player of Greek descent, began his journey at age 5 with KWS Desselgem.',
                 'about-card-2-title': 'Impressive Career',
-                'about-card-2-text': 'After spending six years with Racing Waregem, Filippos moved this year to KSV Oudenaarde U13, showcasing his impressive skills.',
+                'about-card-2-text': 'After spending six years with Racing Waregem, Filippos competes with KSV Oudenaarde U14 Interprovinciaal (2026–2027 season) and from January will play in U15.',
                 'about-card-3-title': 'Valencia Recognition',
-                'about-card-3-text': 'At a Valencia CF football camp, Spanish coach Ignacio Pardo singled him out as one of the camp\'s top talents.',
+                'about-card-3-text': "At a Valencia CF football camp, Spanish coach Ignacio Pardo singled him out as one of the camp's top talents.",
                 'about-card-4-title': 'National Recognition',
                 'about-card-4-text': 'His participation in the U12 Vlaamse Selectie of West Flanders was a major achievement. Among more than 2,000 children, Filippos made the final squad.',
                 'stats-heading': 'Stats & Skills',
                 'skills-chart-title': 'Positions & Skills',
-                'skills-chart-text': 'Filippos excels in multiple positions, with a primary focus on attack. His ability to score and create opportunities makes him a valuable player.',
+                'skills-chart-text': 'Filippos excels as a Winger (Preferred positions: RW / LW). His ability to score and create opportunities makes him a valuable player.',
                 'performance-chart-title': 'Performance Evolution',
                 'performance-chart-text': 'His performance shows a steady upward trend, with continuous improvement in his skills and contributions to the team.',
                 'media-heading': 'Photos & Videos',
@@ -512,8 +612,10 @@
                 'facebook-title': 'Facebook Post',
                 'video-talent-award': 'Video: Filippos won the talent award',
                 'valencia-camp-title': '🦇 Valencia CF Camp 2025',
+                'contact-heading': 'Direct Contact (Scouts & Academies)',
+                'contact-subtext': 'Reach out directly to the player’s representative / parent:',
                 'follow-title': 'Follow him @',
-                'footer-text': '© 2024 Filippos Kouretas Portfolio. All Rights Reserved.',
+                'footer-text': '© 2026 Filippos Kouretas Portfolio. All Rights Reserved.',
                 'about-card-5-title': 'Return to Valencia',
                 'about-card-5-text': 'Returning to Valencia in January 2026 was much more than just a football trip for Filippos. It was the experience of a lifetime!<br><br>After being awarded "Best Talent" at the summer camp, Filippos was back in Spain, this time to experience the pulse of a major European match from the inside.<br><br>🌟 <strong>The Highlights:</strong><br>✅ Elite Training: He participated in high-intensity training sessions under the guidance of Valencia C.F. coaches, gaining new insights and valuable experience.<br>✅ The Dream: The most magical moment came during the Valencia vs. Espanyol match. Filippos stood in the player’s tunnel, came face-to-face with his idols, shook hands with the professionals, and walked onto the pitch of the iconic Estadio Mestalla to the applause of the crowd!<br><br>The focus and joy in his eyes say it all. We continue with hard work and big dreams! 💪',
                 'mestalla-title': 'Filippos at Mestalla stadium',
@@ -523,26 +625,44 @@
                 'mestalla-cap-4': 'Lined up with the professionals.'
             },
             'nl': {
+                'nav-profile': 'Profiel',
+                'nav-about': 'Over',
+                'nav-stats': 'Statistieken',
+                'nav-media': 'Media',
+                'nav-contact': 'Contact',
                 'hero-title': 'Filippos Kouretas',
-                'hero-subtitle': 'Rijzende Voetbaltalent uit België',
+                'hero-subtitle': 'Rijzend Voetbaltalent uit België',
+                'hero-u15-badge': 'KSV Oudenaarde U14 Interprovinciaal • Vanaf januari (2027) actief in U15',
+                'profile-eyebrow': 'Scouting Fact Sheet',
+                'profile-title': 'Player Profile',
+                'profile-january-pill': '⚡ Vanaf januari (2027) actief in U15',
+                'profile-dob-label': 'Geboortedatum',
+                'profile-dob-value': '05/09/2013 <span class="text-sm font-normal text-gray-500">(13 jaar)</span>',
+                'profile-pos-label': 'Positie',
+                'profile-pos-value': 'Buitenspeler <span class="block text-sm font-medium text-blue-700">Voorkeursposities: Rechtsbuiten / Linksbuiten</span>',
+                'profile-foot-label': 'Voet',
+                'profile-foot-value': 'Rechtervoet (Right Foot)',
+                'profile-hw-label': 'Lengte / Gewicht',
+                'profile-cat-label': 'Categorie & Seizoen 2026–2027',
+                'profile-cat-value': 'U14 Interprovinciaal – KSV Oudenaarde',
                 'about-heading': 'Over Filippos',
                 'about-card-1-title': 'De Voetbalreis',
-                'about-card-1-text': 'Filippos, een getalenteerde 12-jarige voetballer van Griekse afkomst, begon zijn reis op 5-jarige leeftijd bij KWS Desselgem.',
+                'about-card-1-text': 'Filippos, een getalenteerde 13-jarige voetballer van Griekse afkomst, begon zijn reis op 5-jarige leeftijd bij KWS Desselgem.',
                 'about-card-2-title': 'Indrukwekkend CV',
-                'about-card-2-text': 'Na zes jaar bij Racing Waregem, is Filippos dit jaar overgestapt naar KSV Oudenaarde U13, waar hij zijn indrukwekkende vaardigheden toont.',
+                'about-card-2-text': 'Na zes jaar bij Racing Waregem speelt Filippos bij KSV Oudenaarde U14 Interprovinciaal (seizoen 2026–2027) en komt hij vanaf januari uit in de U15.',
                 'about-card-3-title': 'Valencia Erkenning',
                 'about-card-3-text': 'Tijdens een voetbalkamp van Valencia CF werd hij door de Spaanse coach Ignacio Pardo aangeduid als een van de grootste talenten van het kamp.',
                 'about-card-4-title': 'Nationale Erkenning',
                 'about-card-4-text': 'Zijn deelname aan de U12 Vlaamse Selectie van West-Vlaanderen was een belangrijke prestatie. Van de meer dan 2.000 kinderen haalde Filippos de eindselectie.',
                 'stats-heading': 'Statistieken & Vaardigheden',
                 'skills-chart-title': 'Posities & Vaardigheden',
-                'skills-chart-text': 'Filippos blinkt uit op meerdere posities, met een focus op de aanval. Zijn vermogen om te scoren en kansen te creëren, maakt hem een waardevolle speler.',
+                'skills-chart-text': 'Filippos blinkt uit als Buitenspeler (Rechtsbuiten / Linksbuiten). Zijn vermogen om te scoren en kansen te creëren, maakt hem een waardevolle speler.',
                 'performance-chart-title': 'Prestatie-evolutie',
                 'performance-chart-text': 'Zijn prestaties vertonen een gestaag stijgende lijn, met een continue verbetering van zijn vaardigheden en bijdragen aan het team.',
-                'media-heading': 'Foto\'s & Video\'s',
+                'media-heading': "Foto's & Video's",
                 'in-action-title': 'Filippos in actie met KSV Oudenaarde',
                 'national-team-title': 'U12 Vlaamse Selectie 2025',
-                'other-photos-title': 'Andere Foto\'s',
+                'other-photos-title': "Andere Foto's",
                 'photo-caption-1': 'Winnen "Top Talent" prijs op het Valencia Kamp, 18 juli 2025.',
                 'photo-caption-2': 'Een blij moment met zijn prijs.',
                 'photo-caption-3': 'Vieren met het team.',
@@ -559,8 +679,10 @@
                 'facebook-title': 'Facebook Bericht',
                 'video-talent-award': 'Video: Filippos won the talent award',
                 'valencia-camp-title': '🦇 Valencia CF Kamp 2025',
+                'contact-heading': 'Direct Contact (Scouts & Academies)',
+                'contact-subtext': 'Neem rechtstreeks contact op met de vertegenwoordiger / ouder van de speler:',
                 'follow-title': 'Volg hem @',
-                'footer-text': '© 2024 Filippos Kouretas Portfolio. Alle rechten voorbehouden.',
+                'footer-text': '© 2026 Filippos Kouretas Portfolio. Alle rechten voorbehouden.',
                 'about-card-5-title': 'Terugkeer naar Valencia',
                 'about-card-5-text': 'Terugkeren naar Valencia in januari 2026 was veel meer dan zomaar een voetbalreis voor Filippos. Het was de ervaring van zijn leven!<br><br>Na het winnen van de "Best Talent" prijs op het zomerkamp, was Filippos terug in Spanje, dit keer om de sfeer van een grote Europese wedstrijd van binnenuit te beleven.<br><br>🌟 <strong>De Hoogtepunten:</strong><br>✅ Elite Training: Hij nam deel aan intensieve trainingssessies onder leiding van coaches van Valencia C.F., waar hij nieuwe inzichten en waardevolle ervaring opdeed.<br>✅ De Droom: Het meest magische moment kwam tijdens de wedstrijd Valencia - Espanyol. Filippos stond in de spelerstunnel, stond oog in oog met zijn idolen, schudde handen met de profs en liep het veld van het iconische Estadio Mestalla op onder luid applaus van het publiek!<br><br>De focus en vreugde in zijn ogen zeggen genoeg. We gaan door met hard werken en grote dromen! 💪',
                 'mestalla-title': 'Filippos in het Mestalla stadion',
@@ -660,10 +782,10 @@
             };
 
             const performanceData = {
-                labels: ['U7', 'U8', 'U9', 'U10', 'U11', 'U12', 'U13'],
+                labels: ['U7', 'U8', 'U9', 'U10', 'U11', 'U12', 'U13', 'U14'],
                 datasets: [{
                     label: 'Goals Scored',
-                    data: [15, 22, 28, 35, 42, 50, 60],
+                    data: [15, 22, 28, 35, 42, 50, 60, 68],
                     borderColor: 'rgba(59, 130, 246, 1)',
                     backgroundColor: 'rgba(59, 130, 246, 0.2)',
                     fill: true,
@@ -778,6 +900,10 @@
                     modal.style.display = "none";
                 }
             }
+        });
+    </script>
+</body>
+</html>
         });
     </script>
 </body>
